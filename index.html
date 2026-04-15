@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Premium E-Commerce Experience</title>
+    <meta name="description" content="Discover curated premium products at Lumina. Experience the next generation of online shopping.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">Lumina<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Collection</a></li>
+                <li><a href="#">New Arrivals</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" id="search-btn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></button>
+                <button class="icon-btn" id="cart-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <section class="container chat-section">
+        <div class="chat-card">
+            <div class="chat-header">
+                <h3>AI Chat Demo</h3>
+                <span id="chat-status" class="chat-status">Ready</span>
+            </div>
+            <div class="chat-controls">
+                <select id="model">
+                    <option value="openai">OpenAI (auto model)</option>
+                    <option value="hf">HuggingFace (Mistral-7B-Instruct)</option>
+                </select>
+                <label class="tools-toggle">
+                    <input id="use-tools" type="checkbox">
+                    Use OpenAI tools
+                </label>
+                <button id="reset-chat-btn" class="btn btn-secondary">Reset Chat</button>
+            </div>
+            <div id="chat-box" class="chat-box"></div>
+            <div class="chat-input-row">
+                <input type="text" id="user-input" placeholder="Type message..." />
+                <button id="send-btn" class="btn btn-primary">Send</button>
+            </div>
+        </div>
+    </section>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Elevate Your <span>Lifestyle</span></h1>
+                    <p class="hero-subtitle">Curated collection of high-quality essentials designed for the modern individual.</p>
+                    <div class="hero-cta">
+                        <button class="btn btn-primary">Shop Now</button>
+                        <button class="btn btn-secondary">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="electronics">Electronics</button>
+                    <button class="filter-btn" data-category="jewelery">Jewelry</button>
+                    <button class="filter-btn" data-category="men's clothing">Men</button>
+                    <button class="filter-btn" data-category="women's clothing">Women</button>
+                </div>
+            </div>
+
+            <div id="product-grid" class="product-grid">
+                <!-- Skeleton Loading State -->
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+                <div class="skeleton-card"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">Lumina<span>.</span></div>
+                <p>Redefining the shopping experience with curated luxury and effortless design.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-subscribe">
+                <h4>Stay Updated</h4>
+                <div class="subscribe-form">
+                    <input type="email" placeholder="Your email">
+                    <button class="btn btn-primary">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Lumina E-Commerce. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
